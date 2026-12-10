@@ -299,6 +299,7 @@ tbody th { font-weight: 450; }
 .resource-list { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(1.5rem, 3.4vw, 3.8rem); }
 .resource-list li { display: flex; align-items: center; gap: 0.7rem; padding: 0.96rem 0; border-top: 1px solid #c0c7ba; font-weight: 550; }
 .resource-list .icon { width: 1.2rem; height: 1.2rem; color: #61705c; }
+.resource-list a { text-decoration: underline; text-underline-offset: 0.2em; }
 .resource-list .soon { margin-left: auto; font-size: 0.86rem; font-weight: 450; color: #566150; }
 .footer { border-top: 1px solid var(--line); }
 .footer-layout { padding-block: 1.55rem; }
