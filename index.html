@@ -20,7 +20,7 @@
   <link rel="preload" href="assets/fonts/instrument-regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/instrument-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/images/kitchen-cutaway.webp" as="image" type="image/webp">
-  <link rel="stylesheet" href="style.css?v=2ef029fd7f">
+  <link rel="stylesheet" href="style.css?v=7913e82ad7">
   <script src="site.js?v=7a187d3884" defer></script>
 </head>
 <body id="top">
@@ -45,8 +45,9 @@
           <nav class="hero-resources" aria-label="Project resources">
             <a class="button primary" href="https://github.com/jzygo/KPhyScene" aria-label="Code on GitHub"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#code"></use></svg>Code</a>
             <a class="button secondary" href="#abstract" aria-label="Paper abstract"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#file"></use></svg>Paper</a>
-            <a class="button secondary" href="#datasets"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#database"></use></svg>Datasets</a>
             <a class="button secondary" href="https://github.com/jzygo/KPhyScene#pretrained-checkpoints" aria-label="Models and checkpoint release status"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#box"></use></svg>Models</a>
+            <a class="button secondary dataset-link" href="https://huggingface.co/datasets/jzygo/UniArticulation-136K" aria-label="UniArticulation-136K dataset on Hugging Face"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#database"></use></svg>UniArticulation-136K</a>
+            <a class="button secondary dataset-link" href="https://huggingface.co/datasets/jzygo/ArticulateRoom-20K" aria-label="ArticulateRoom-20K dataset on Hugging Face"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#database"></use></svg>ArticulateRoom-20K</a>
           </nav>
           <p class="lead">Reconstruct a room from images, recover how its parts move, and bring it into physical simulation.</p>
           <div class="hero-actions">
@@ -81,7 +82,7 @@
           </div>
           <div>
             <p>First, KPhyScene decouples global translation from local rotation and scale, and incorporates multi-view visual and 3D geometric conditions to improve layout accuracy and object geometry. Optimization under physical constraints further improves simulation stability. Second, we introduce a topology-driven part segmentation paradigm based on a geodesic graph neural network, and inject topological information into articulation generation to improve movable-part segmentation and kinematic parameter prediction. Third, we introduce a large-scale dataset comprising 136,232 distinct objects with complete kinematic annotations and approximately 20,000 interactive scenes.</p>
-            <p>Experiments demonstrate that KPhyScene outperforms existing open-source baselines across scene generation, part segmentation, and articulation inference. Our code and datasets will be publicly released to provide an effective and open baseline for interactive 3D scene generation.</p>
+            <p>Experiments demonstrate that KPhyScene outperforms existing open-source baselines across scene generation, part segmentation, and articulation inference. Our publicly available code and datasets provide an effective and open baseline for interactive 3D scene generation.</p>
           </div>
         </div>
       </div>
@@ -289,8 +290,14 @@
         </div>
         <div class="dataset-copy">
           <h2 id="dataset-title">Articulation <em>at scale</em></h2>
-          <div class="dataset-description"><h3>UniArticulation-136K</h3><p>136,232 objects across 281 categories, with part annotations and 230,932 movable joints.</p></div>
-          <div class="dataset-description"><h3>ArticulateRoom-20K</h3><p>About 20,000 interactive indoor scenes with support relationships, multi-view observations, and articulated objects.</p></div>
+          <div class="dataset-description">
+            <h3><a href="https://huggingface.co/datasets/jzygo/UniArticulation-136K">UniArticulation-136K <span aria-hidden="true">↗</span></a></h3>
+            <p>136,232 objects across 281 categories, with part annotations and 230,932 movable joints.</p>
+          </div>
+          <div class="dataset-description">
+            <h3><a href="https://huggingface.co/datasets/jzygo/ArticulateRoom-20K">ArticulateRoom-20K <span aria-hidden="true">↗</span></a></h3>
+            <p>About 20,000 interactive indoor scenes with support relationships, multi-view observations, and articulated objects.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -299,9 +306,10 @@
       <div class="wrap resources-layout">
         <h2 id="resources-title">Resources</h2>
         <ul class="resource-list">
-          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#file"></use></svg><span>Paper</span><span class="soon">Coming soon</span></li>
           <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#code"></use></svg><a href="https://github.com/jzygo/KPhyScene">Code on GitHub</a></li>
-          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#database"></use></svg><span>Datasets</span><span class="soon">Coming soon</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#database"></use></svg><a href="https://huggingface.co/datasets/jzygo/UniArticulation-136K">UniArticulation-136K</a></li>
+          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#database"></use></svg><a href="https://huggingface.co/datasets/jzygo/ArticulateRoom-20K">ArticulateRoom-20K</a></li>
+          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#file"></use></svg><span>Paper</span><span class="soon">Coming soon</span></li>
           <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#box"></use></svg><span>Models</span><span class="soon">Coming soon</span></li>
         </ul>
       </div>
